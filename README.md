@@ -1,1 +1,2 @@
-# super-duper-winner
+Учебные заметки по GitHub
+Автор: Илья
